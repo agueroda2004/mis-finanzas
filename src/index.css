@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .material-symbols-outlined {
+    font-variation-settings:
+      "FILL" 1,
+      "wght" 400,
+      "GRAD" 0,
+      "opsz" 24;
+  }
+}
+
+@theme {
+  --color-primary: #11d462;
+  --color-background-light: #f6f8f7;
+  --font-family-primary: "Poppins", sans-serif;
+}
